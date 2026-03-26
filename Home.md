@@ -1,0 +1,69 @@
+# NightscoutTV for Roku  
+a client screensaver/app for Roku to display read-only information from a running Nightscout server  
+  
+<img width="1280" height="640" alt="NightscoutTV for Github" src="https://github.com/user-attachments/assets/c16ab28e-8d2f-4bb0-bb2f-525a19261b42" />
+
+## DISCLAIMERS  
+### NIGHTSCOUT #WeAreNotWaiting  
+(!) IMPORTANT - As with Nightscout, it is important to understand that this project:  
+   • is an open-source, community-based project and is not supported by any company  
+   • is not officially approved or regulated for diabetes therapy and/or treatment in any way  
+   You must understand that you take full responsibility for building and running this DIY system and you agree to do so at your own risk.  
+(!) SAFETY
+   • This project requires a working internet connection and availability of any third-party cloud services used  
+   • Do not rely only on Nightscout as the only way you have of knowing your blood glucose values and trends  
+   • Make sure you're ready to cope with an unexpected failure and always have alternative ways to check your blood glucose levels  
+The Roku platform is neither Safety-Grade nor Medical Grade. People change the channel. For a dedicated display, consider a [SugarPixel](https://customtypeone.com/products/sugarpixel).  
+
+## Screenshots
+### Keep scrolling... there's more after these screenshots...
+![002](https://github.com/user-attachments/assets/9d24fbfe-91a8-4bda-b488-a04e64137bdc)
+![003](https://github.com/user-attachments/assets/02629f78-30f0-4d80-a77b-37483dc513c0)
+![004](https://github.com/user-attachments/assets/296783df-f7c8-4d9a-beff-eb9b3ece2187)
+![005](https://github.com/user-attachments/assets/bea7f1d6-bd9e-42ec-9733-63985462068b)
+![006](https://github.com/user-attachments/assets/7dc801cf-93ea-4b69-b343-5178059239da)
+![007](https://github.com/user-attachments/assets/9057b8f0-164e-43d2-92a2-c689413bcabc)
+![008](https://github.com/user-attachments/assets/7293fe23-5901-48b2-8045-b94e39005868)
+  
+## PREREQUISITES  
+1. Fully-operational [Nightscout Server setup](https://nightscout.github.io/), with:    
+   a. HTTPS:// access URL.  
+   b. Access token with "readable" permission.  
+      • To set up an access token, navigate to your Nightscout URL, authenticate, then top-right Hamburger Icon > Admin Tools > Subjects > Add New Subject > Name "roku", Roles "READABLE" > Click Save button.  
+   c. Uploader sending it at least Continuous Glucose Monitor Information (Recommended: [Nighscout Foundation's XDrip+](https://github.com/nightscoutfoundation/xdrip)).  
+   d. (Optional) Other uploaders contributing information, e.g. [jwoglom-tconnectsync](https://github.com/jwoglom/tconnectsync)    
+  
+## INSTALLATION  
+1. Download all files  
+2. (Optional) To ease on-TV setup, consider editing NightscoutSetup.brs at the two lines labeled "'CUSTOMIZE STRING BELOW TO EASE ROKU OSK INPUTS".  
+3. Zip all files. 7-Zip works fine with Compression Level 9-Ultra. Just ensure the .Zip archive root folder contains the 1 file ("manifest") and the three directories ("components", "images", & "source").
+4. To sideload-install the Zip file, refer to [Roku's Developer Instructions](https://developer.roku.com/docs/developer-program/getting-started/developer-setup.md)  
+   a. NOTE: Roku platform limitations prevent sideload-installed apps from providing user access to the Screensaver Settings menu option.  
+            However, the Screensaver Settings menu option DOES display upon initial app sideloading.  
+            Therefore, to return to Screensaver Settings, remove then re-sideload-install NightscoutTV on your Roku device.  
+            This limitation will remain until the app graduates from Alpha version, when I'll publish the Beta version in the Roku App Store (free just like Nightscout).  
+5. Observe the 8-second disclaimer splash screen, which says the same as the "DISCLAIMERS" section above.  
+6. Configure the Setup screen IMMEDIATELY after the disclaimer splash screen disappears, due to Note 4.a. above.  
+   a. NOTE: Remember the optional Step 2 can ease this process!  
+  
+## USAGE  
+1. To ensure it's now your Default Screensaver:  
+   a. Go to Roku Home > Settings > Theme > Screensavers > NightscoutTV for Roku (dev) > Set as screensaver.  
+      (If the option doesn't exist, then it's already set as the screensaver.)  
+2. To adjust the Screensaver Start Time:  
+   a. Go to Roku Home > Settings > Theme > (scroll down to "Additional settings") > Screensaver Start Time.  
+3. To manually launch NightscoutTV as an app:  
+   a. Go to Roku Home > (find the Black "Nightscout Owl" on a Green-Rectangle background -- sideloaded apps tend to go to bottom of the list) > Open it!  
+  
+## TESTING THUS FAR  
+• Platform: 4800X Roku Ultra boxes running Software Version 15.1, with Display Resolutions of 720p and 1080p.  
+• Features: CGM, Bolus/Treatment, Temp-Basil (e.g. from Tandem tslim X2) and Profile-Basil (each displayed in a unique shade of blue), CAGE, and SAGE.   
+  
+## PENDING INITIAL TESTING  
+• IAGE  
+• BAGE  
+  
+## MORE DISCLAIMERS  
+• This software was written mostly by Claude AI. While it seems to me to be completely functional in my testing, and a good match to my Nightscout client, it is Alpha software written by AI. 
+  So, VALIDATE IT BEFORE MAKING DECISIONS ON IT.   
+• Over time, I intend to review all code manually, after which point we'll call the software "released" or V1.0.
