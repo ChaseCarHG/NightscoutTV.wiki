@@ -43,19 +43,13 @@ The Roku platform is neither Safety-Grade nor Medical Grade. People change the c
    d. (Optional) Other uploaders contributing information, e.g. [jwoglom-tconnectsync](https://github.com/jwoglom/tconnectsync)    
   
 ## INSTALLATION  
-INSTALLATION  
-1. Download all files -- recommend the "Releases" section on the right. **Download the "NightscoutTV.zip" file (NOT the source code zip).**  
-   a. (Optional, recommended for developers) To ease on-TV setup, consider editing NightscoutSetup.brs at the two lines labeled "'CUSTOMIZE STRING BELOW TO EASE ROKU OSK INPUTS".   
-      Afterwards, ensure all files re-zipped. (7-Zip works fine with Compression Level 9-Ultra.)  
-      Just ensure the .Zip archive root folder contains the 1 file ("manifest") and the 3 directories ("components", "images", & "source")).  
-2. To sideload-install the Zip file, refer to [Roku's Developer Instructions](https://developer.roku.com/docs/developer-program/getting-started/developer-setup.md)  
-   a. NOTE: Roku platform limitations prevent sideload-installed apps from providing user access to the Screensaver Settings menu option.  
-            However, the Screensaver Settings menu option DOES display upon initial app sideloading.  
-            Therefore, to return to Screensaver Settings, remove then re-sideload-install NightscoutTV on your Roku device.  
-            This limitation will remain until the app graduates from Alpha version, when I'll publish the Beta version in the Roku App Store (free just like Nightscout).  
-3. Observe the 8-second disclaimer splash screen, which says the same as the "DISCLAIMERS" section above.  
-4. Configure the Setup screen IMMEDIATELY after the disclaimer splash screen disappears, due to Note 4.a. above.  
-   a. NOTE: Remember the optional Step 2 can ease this process!  
+### SIDELOADING (MANUAL INSTALLATION)  
+* See [README.md](https://github.com/ChaseCarHG/NightscoutTV/blob/main/README.md) for Sideloading Instructions & Roku Platform Limitations  
+  
+### ROKU STORE (EASY INSTALLATION) (still FREE!)  
+* Coming soon! [This link](https://my.roku.com/account/add/NightscoutTV) will work upon arrival.  
+* Status: Currently appealing to Roku to allow interactivity (timespan changes & manual refresh) only when manually launched in App Mode.   
+* Note the Roku Store prohibits interactivity when in Screensaver Mode. The latest releases fully comply with (and embrase) this requirement.  
   
 ## USAGE  
 1. To ensure it's now your Default Screensaver:  
