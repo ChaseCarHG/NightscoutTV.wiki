@@ -43,6 +43,7 @@ The Roku platform is neither Safety-Grade nor Medical Grade. People change the c
    d. (Optional) Other uploaders contributing information, e.g. [jwoglom-tconnectsync](https://github.com/jwoglom/tconnectsync)    
   
 ## INSTALLATION  
+Select from either of the two methods below:  
 ### Sideloading (Manual Install)  
 * See [README.md](https://github.com/ChaseCarHG/NightscoutTV/blob/main/README.md) for Sideloading Instructions & Roku Platform Limitations  
   
