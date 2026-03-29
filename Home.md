@@ -16,23 +16,11 @@ a client screensaver/app for Roku to display read-only information from a runnin
 The Roku platform is neither Safety-Grade nor Medical Grade. People change the channel. For a dedicated display, consider a [SugarPixel](https://customtypeone.com/products/sugarpixel).  
 
 ## Screenshots
-### Keep scrolling... there's more after these screenshots...
-![002](https://github.com/user-attachments/assets/9d24fbfe-91a8-4bda-b488-a04e64137bdc)
-![003](https://github.com/user-attachments/assets/02629f78-30f0-4d80-a77b-37483dc513c0)
-![004](https://github.com/user-attachments/assets/296783df-f7c8-4d9a-beff-eb9b3ece2187)
-![005](https://github.com/user-attachments/assets/bea7f1d6-bd9e-42ec-9733-63985462068b)
-![006](https://github.com/user-attachments/assets/7dc801cf-93ea-4b69-b343-5178059239da)
-![007](https://github.com/user-attachments/assets/9057b8f0-164e-43d2-92a2-c689413bcabc)
-![008](https://github.com/user-attachments/assets/7293fe23-5901-48b2-8045-b94e39005868)
+### Keep scrolling... there's more after these screenshots...  
+![002](https://github.com/user-attachments/assets/9d24fbfe-91a8-4bda-b488-a04e64137bdc)  
+![003](https://github.com/user-attachments/assets/02629f78-30f0-4d80-a77b-37483dc513c0)  
+... or Ctrl+Click below to preview shorter timespans...  
 
----
-
-<a href="https://github.com/user-attachments/assets/9d24fbfe-91a8-4bda-b488-a04e64137bdc" target="_blank">
-  <img src="https://github.com/user-attachments/assets/9d24fbfe-91a8-4bda-b488-a04e64137bdc" width="200">
-</a>
-<a href="https://github.com/user-attachments/assets/02629f78-30f0-4d80-a77b-37483dc513c0" target="_blank">
-  <img src="https://github.com/user-attachments/assets/02629f78-30f0-4d80-a77b-37483dc513c0" width="200">
-</a>
 <a href="https://github.com/user-attachments/assets/296783df-f7c8-4d9a-beff-eb9b3ece2187" target="_blank">
   <img src="https://github.com/user-attachments/assets/296783df-f7c8-4d9a-beff-eb9b3ece2187" width="200">
 </a>
