@@ -46,7 +46,7 @@ The Roku platform is neither Safety-Grade nor Medical Grade. People change the c
 ### Sideloading (Manual Install)  
 * See [README.md](https://github.com/ChaseCarHG/NightscoutTV/blob/main/README.md) for Sideloading Instructions & Roku Platform Limitations  
   
-### Roku Store (Easy Install and still FREE!)  
+### Roku Store (Easy Install and [still FREE](https://github.com/ChaseCarHG/NightscoutTV/blob/main/LICENSE)!)  
 * Coming soon! [This link](https://my.roku.com/account/add/NightscoutTV) will work upon arrival.  
 * Status: Currently appealing to Roku to allow interactivity (timespan changes & manual refresh) only when manually launched in App Mode.   
 * Note the Roku Store prohibits interactivity when in Screensaver Mode. The latest releases fully comply with (and embrase) this requirement.  
